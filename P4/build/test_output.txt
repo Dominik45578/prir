@@ -1,0 +1,89 @@
+=== RAPORT TESTOW MPI ===
+
+---------------------------------------------------
+TEST #1: N=1000, M=1000, Workers=1
+Mnozenie: 1000x1000 * 1000x1000
+Czas obliczen: 4.3177s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #2: N=1000, M=1000, Workers=2
+Mnozenie: 1000x1000 * 1000x1000
+Czas obliczen: 2.51808s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #3: N=1000, M=1000, Workers=4
+Mnozenie: 1000x1000 * 1000x1000
+Czas obliczen: 1.41283s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #4: N=1000, M=1000, Workers=8
+Mnozenie: 1000x1000 * 1000x1000
+Czas obliczen: 1.03322s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #5: N=1000, M=1000, Workers=16
+Mnozenie: 1000x1000 * 1000x1000
+Czas obliczen: 0.944021s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #6: N=1000, M=1000, Workers=32
+Mnozenie: 1000x1000 * 1000x1000
+Czas obliczen: 1.35396s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #7: N=1000, M=1000, Workers=64
+Mnozenie: 1000x1000 * 1000x1000
+Czas obliczen: 1.86961s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #8: N=10000, M=1000, Workers=1
+Mnozenie: 10000x1000 * 1000x10000
+Czas obliczen: 584.37s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #9: N=10000, M=1000, Workers=2
+Mnozenie: 10000x1000 * 1000x10000
+Czas obliczen: 339.771s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #10: N=10000, M=1000, Workers=4
+Mnozenie: 10000x1000 * 1000x10000
+Czas obliczen: 199.329s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #11: N=10000, M=1000, Workers=8
+Mnozenie: 10000x1000 * 1000x10000
+Czas obliczen: 149.435s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #12: N=10000, M=1000, Workers=16
+Mnozenie: 10000x1000 * 1000x10000
+Czas obliczen: 126.359s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #13: N=10000, M=1000, Workers=32
+Mnozenie: 10000x1000 * 1000x10000
+Czas obliczen: 126.288s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #14: N=10000, M=1000, Workers=64
+Mnozenie: 10000x1000 * 1000x10000
+Czas obliczen: 133.668s
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #15: N=10000, M=5000, Workers=1
+Mnozenie: 10000x5000 * 5000x10000

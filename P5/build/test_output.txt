@@ -1,0 +1,55 @@
+=== RAPORT TESTOW MPI ===
+
+---------------------------------------------------
+TEST #1: N=1000, M=1000, Workers=1
+
+=== START HYPERCUBE BROADCAST (Dimensions: 0) ===
+Czas działania : 1.24416 dla P =  1, N = 1000, M = 1000
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #2: N=1000, M=1000, Workers=2
+
+=== START HYPERCUBE BROADCAST (Dimensions: 1) ===
+Czas działania : 0.676744 dla P =  2, N = 1000, M = 1000
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #3: N=1000, M=1000, Workers=4
+
+=== START HYPERCUBE BROADCAST (Dimensions: 2) ===
+Czas działania : 0.395716 dla P =  4, N = 1000, M = 1000
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #4: N=1000, M=1000, Workers=8
+
+=== START HYPERCUBE BROADCAST (Dimensions: 3) ===
+Czas działania : 0.295931 dla P =  8, N = 1000, M = 1000
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #5: N=1000, M=1000, Workers=16
+
+=== START HYPERCUBE BROADCAST (Dimensions: 4) ===
+Czas działania : 0.273362 dla P =  16, N = 1000, M = 1000
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #6: N=1000, M=1000, Workers=32
+
+=== START HYPERCUBE BROADCAST (Dimensions: 5) ===
+Czas działania : 0.567131 dla P =  32, N = 1000, M = 1000
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #7: N=1000, M=1000, Workers=64
+
+=== START HYPERCUBE BROADCAST (Dimensions: 6) ===
+Czas działania : 0.837052 dla P =  64, N = 1000, M = 1000
+[RESULT] SUCCESS (Exit Code: 0)
+
+---------------------------------------------------
+TEST #8: N=10000, M=1000, Workers=1
+
+=== START HYPERCUBE BROADCAST (Dimensions: 0) ===

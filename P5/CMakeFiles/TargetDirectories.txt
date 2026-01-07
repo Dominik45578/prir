@@ -1,0 +1,4 @@
+/mnt/c/Users/Dominik/CLionProjects/P5/CMakeFiles/hmul.dir
+/mnt/c/Users/Dominik/CLionProjects/P5/CMakeFiles/test.dir
+/mnt/c/Users/Dominik/CLionProjects/P5/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Dominik/CLionProjects/P5/CMakeFiles/rebuild_cache.dir

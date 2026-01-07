@@ -1,0 +1,4 @@
+/mnt/c/Users/Dominik/CLionProjects/P4/CMakeFiles/mpi.dir
+/mnt/c/Users/Dominik/CLionProjects/P4/CMakeFiles/test.dir
+/mnt/c/Users/Dominik/CLionProjects/P4/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Dominik/CLionProjects/P4/CMakeFiles/rebuild_cache.dir
